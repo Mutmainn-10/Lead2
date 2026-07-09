@@ -1,0 +1,63 @@
+{
+  "model": "claude-sonnet-5",
+  "photography_business": {
+    "brand_name": "Your Studio Name",
+    "photographer_name": "Your Name",
+    "location": "Atlanta, GA",
+    "niche": "brand photography for local businesses",
+    "offer": "a 30-minute brand photo audit plus a mini shoot package",
+    "portfolio_url": "https://yourphotographywebsite.com",
+    "booking_url": "https://yourphotographywebsite.com/contact",
+    "tone": "warm, specific, confident, not pushy"
+  },
+  "lead_filters": {
+    "ideal_customers": [
+      "boutiques",
+      "restaurants",
+      "fitness studios",
+      "salons",
+      "real estate agents",
+      "wedding venues",
+      "event planners"
+    ],
+    "avoid": [
+      "businesses with no public-facing brand",
+      "national chains",
+      "companies outside the service area"
+    ]
+  },
+  "campaign": {
+    "channel": "email",
+    "call_to_action": "Would you be open to a quick 10-minute call next week?",
+    "follow_up_days": [3, 7, 14]
+  },
+  "social_promotion": {
+    "primary_goal": "book discovery calls for photography services",
+    "content_pillars": [
+      "before and after photo improvements",
+      "behind the scenes shoot process",
+      "client success stories",
+      "local business marketing tips",
+      "seasonal photo ideas",
+      "portfolio highlights"
+    ],
+    "instagram": {
+      "handle": "@yourstudio",
+      "post_types": ["reel", "carousel", "story", "single_image"],
+      "weekly_posts": 4,
+      "cta": "DM 'PHOTOS' or book through the profile link"
+    },
+    "reddit": {
+      "target_subreddits": [
+        "r/smallbusiness",
+        "r/Entrepreneur",
+        "r/photography",
+        "r/AskPhotography",
+        "local city subreddits"
+      ],
+      "weekly_posts": 2,
+      "promotion_ratio": "At least 9 helpful comments or posts for every 1 self-promotional post",
+      "cta": "Offer useful advice first; mention services only when relevant and allowed by subreddit rules."
+    }
+  }
+}
